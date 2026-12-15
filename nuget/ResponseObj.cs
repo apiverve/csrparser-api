@@ -62,6 +62,12 @@ namespace APIVerve.API.CSRParser
         [JsonProperty("is_valid")]
         public bool? IsValid { get; set; }
 
+        [JsonProperty("signature_verified")]
+        public bool? SignatureVerified { get; set; }
+
+        [JsonProperty("invalid_reason")]
+        public object InvalidReason { get; set; }
+
         [JsonProperty("security_assessment")]
         public SecurityAssessment SecurityAssessment { get; set; }
     }
@@ -100,6 +106,9 @@ namespace APIVerve.API.CSRParser
 
         [JsonProperty("key_strength")]
         public string KeyStrength { get; set; }
+
+        [JsonProperty("signature_valid")]
+        public bool? SignatureValid { get; set; }
     }
 
     public partial class Subject
