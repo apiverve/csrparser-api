@@ -35,6 +35,8 @@ declare module '@apiverve/csrparser' {
       sizeBytes:          number | null;
       format:             null | string;
       isValid:            boolean | null;
+      signatureVerified:  boolean | null;
+      invalidReason:      null;
       securityAssessment: SecurityAssessment;
   }
   
@@ -54,6 +56,7 @@ declare module '@apiverve/csrparser' {
       isWeakKey:             boolean | null;
       isDeprecatedSignature: boolean | null;
       keyStrength:           null | string;
+      signatureValid:        boolean | null;
   }
   
   interface Subject {
