@@ -66,6 +66,8 @@ class CsrparserData {
   num? sizeBytes;
   String? format;
   bool? isValid;
+  bool? signatureVerified;
+  dynamic invalidReason;
   CsrparserDataSecurityAssessment? securityAssessment;
 
   CsrparserData({
@@ -79,6 +81,8 @@ class CsrparserData {
     this.sizeBytes,
     this.format,
     this.isValid,
+    this.signatureVerified,
+    this.invalidReason,
     this.securityAssessment,
   });
 
@@ -93,6 +97,8 @@ class CsrparserData {
       sizeBytes: json['size_bytes'],
       format: json['format'],
       isValid: json['is_valid'],
+      signatureVerified: json['signature_verified'],
+      invalidReason: json['invalid_reason'],
       securityAssessment: json['security_assessment'] != null ? CsrparserDataSecurityAssessment.fromJson(json['security_assessment']) : null,
     );
 }
@@ -167,17 +173,20 @@ class CsrparserDataSecurityAssessment {
   bool? isWeakKey;
   bool? isDeprecatedSignature;
   String? keyStrength;
+  bool? signatureValid;
 
   CsrparserDataSecurityAssessment({
     this.isWeakKey,
     this.isDeprecatedSignature,
     this.keyStrength,
+    this.signatureValid,
   });
 
   factory CsrparserDataSecurityAssessment.fromJson(Map<String, dynamic> json) => CsrparserDataSecurityAssessment(
       isWeakKey: json['is_weak_key'],
       isDeprecatedSignature: json['is_deprecated_signature'],
       keyStrength: json['key_strength'],
+      signatureValid: json['signature_valid'],
     );
 }
 

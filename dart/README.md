@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_csrparser: ^1.2.7
+  apiverve_csrparser: ^1.2.8
 ```
 
 Then run:
@@ -94,10 +94,13 @@ rJCMi+GypGf9xQUfCJBhTDQVQ3fmCKTfddDeeVbJBrA=
     "size_bytes": 704,
     "format": "PEM",
     "is_valid": true,
+    "signature_verified": true,
+    "invalid_reason": null,
     "security_assessment": {
       "is_weak_key": false,
       "is_deprecated_signature": false,
-      "key_strength": "acceptable"
+      "key_strength": "acceptable",
+      "signature_valid": true
     }
   }
 }
