@@ -159,10 +159,13 @@ print(result)
     "size_bytes": 704,
     "format": "PEM",
     "is_valid": true,
+    "signature_verified": true,
+    "invalid_reason": null,
     "security_assessment": {
       "is_weak_key": false,
       "is_deprecated_signature": false,
-      "key_strength": "acceptable"
+      "key_strength": "acceptable",
+      "signature_valid": true
     }
   }
 }
